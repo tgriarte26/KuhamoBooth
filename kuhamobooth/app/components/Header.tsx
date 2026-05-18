@@ -8,16 +8,8 @@ const supermercado = Supermercado_One({
 
 export default function Header() {
   return (
-    <header className="w-full bg-white">
-      <div className="flex flex-col items-center pt-5 ">
-        <Link
-          href="/"
-          className={`${supermercado.className} text-[#2d69eb] text-5xl select-none`}
-        >
-          kuhamo booth
-        </Link>
-
-        <div className="flex items-center gap-10 mt-4">
+    /*
+      <div className="flex items-center gap-10 mt-4">
           <Link href="/" className={`${supermercado.className} text-[#2d69eb] text-2xl`}>
             TikTok
           </Link>
@@ -31,6 +23,15 @@ export default function Header() {
             About
           </Link>
         </div>
+    */
+    <header className="w-full bg-white">
+      <div className="flex flex-col items-center pt-5 ">
+        <Link
+          href="/"
+          className={`${supermercado.className} text-[#eb2d4f] text-5xl select-none`}
+        >
+          kuhamo booth
+        </Link>
       </div>
     </header>
   );
